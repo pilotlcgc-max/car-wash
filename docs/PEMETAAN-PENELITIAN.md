@@ -18,6 +18,12 @@ Dasar: file `LAPORAN_TA-...-REV_1-New.pdf`, Bab I Bagian 1.5 (Ruang Lingkup, 10 
 | 9 | Pemodelan DFD dan perancangan basis data | `docs/DFD.md`, `docs/STRUKTUR-DATABASE.md` |
 | 10 | Black Box Testing dan SUS | `docs/PENGUJIAN-BLACKBOX.md`, tes otomatis di `tests/Feature` |
 
+## Tambahan Revisi 2
+
+| Permintaan revisi | Wujud di kode |
+|-------------------|---------------|
+| Galeri berisi foto-foto pada halaman awal web | Bagian **Galeri** di bawah Daftar layanan pada beranda (`HomeController`, `resources/views/home.blade.php`). Foto diambil dari folder `public/images/galeri`, bisa diperbesar. Panduan di `docs/GALERI.md`. |
+
 ## Kebutuhan fungsional (Bab 3.4.1, tidak berubah)
 
 | Kebutuhan | Rute | Controller |
